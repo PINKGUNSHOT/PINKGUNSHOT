@@ -5,5 +5,5 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=PINKGUNSHOT&color=3333BB&style=flat-square&label=ants" />
  
-<p align="center"> wip (⌒_⌒)
+
 
